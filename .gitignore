@@ -1,55 +1,35 @@
-# Prerequisites
-*.d
+# Whitelist: only the code needed to reproduce the results is tracked. Everything else stays local.
+/*
+!/.gitignore
+!/README.md
+!/index.html
+!/vt_catapult.py
+!/scene.py
+!/rule_model.py
+!/test_rule_model.py
+!/run_rules.py
+!/run_rules_eig.py
+!/fig_report.py
+!/fig_rules_eig.py
+!/01_catapult_ground_truth.ipynb
+!/02_catapult_variants_test.ipynb
+!/04_rule_lists.ipynb
+!/figures/
+!/gen/
 
-# Object files
-*.o
-*.ko
-*.obj
-*.elf
+/gen/*
+!/gen/RuleListGen.jl
+!/gen/Project.toml
+!/gen/Manifest.toml
+!/gen/test_gen.jl
+!/gen/run_gen.jl
+!/gen/run_gen_eig.jl
+!/gen/export_data.py
+!/gen/export_pools.py
+!/gen/export_test_eig.py
+!/gen/export_test_hyps.py
+!/gen/compare_gen.py
+!/gen/compare_gen_eig.py
 
-# Linker output
-*.ilk
-*.map
-*.exp
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
-*.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
-
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
-
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
-
-# debug information files
-*.dwo
+__pycache__/
+.ipynb_checkpoints/
