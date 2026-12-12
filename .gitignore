@@ -33,3 +33,27 @@
 
 __pycache__/
 .ipynb_checkpoints/
+
+# final report: coverage fixes, cutoff sweeps, added figures (run from the repository root)
+!/explore/
+/explore/*
+!/explore/ucb/
+/explore/ucb/*
+!/explore/ucb/run_ucb.py
+!/explore/ucb/run_ucbmix.py
+!/explore/ucb/run_ucbprop_randval.py
+!/explore/ucb/analyze_proprv.py
+!/explore/ucb/analyze_mix.py
+!/explore/two_stage/
+/explore/two_stage/*
+!/explore/two_stage/run_two_stage.py
+!/explore/two_stage/run_two_stage_mix.py
+!/explore/two_stage/analyze_mix.py
+!/explore/cutoffs/
+/explore/cutoffs/*
+!/explore/cutoffs/sweep_truth.py
+!/explore/cutoffs/cutoffs2.py
+!/explore/figs/
+/explore/figs/*
+!/explore/figs/fig_extra.py
+!/explore/figs/fig_report_final.py
